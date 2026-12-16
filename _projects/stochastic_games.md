@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Concurrent Stochastic Games
+title: Sequential Decision-Making
 description: Algorithms with guaranteed precision for decision-making under uncertainty with multiple agents
 img: assets/img/CSGs.jpg
 importance: 2
