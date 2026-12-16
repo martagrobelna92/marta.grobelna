@@ -25,7 +25,7 @@ ninja.data = [{
           },
         },{id: "nav-projects",
           title: "projects",
-          description: "A growing collection of your cool projects.",
+          description: "",
           section: "Navigation",
           handler: () => {
             window.location.href = "/projects/";
@@ -54,8 +54,13 @@ ninja.data = [{
           description: "Web platform that grades automata-theory exercises automatically, used by thousands of students worldwide",
           section: "Projects",handler: () => {
               window.location.href = "/projects/automata_tutor/";
-            },},{id: "projects-concurrent-stochastic-games",
-          title: 'Concurrent Stochastic Games',
+            },},{id: "projects-battery-arbitrage",
+          title: 'Battery Arbitrage',
+          description: "Forecasting German day-ahead electricity prices and scheduling a battery against the forecast",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/battery_arbitrage/";
+            },},{id: "projects-sequential-decision-making",
+          title: 'Sequential Decision-Making',
           description: "Algorithms with guaranteed precision for decision-making under uncertainty with multiple agents",
           section: "Projects",handler: () => {
               window.location.href = "/projects/stochastic_games/";
@@ -65,6 +70,20 @@ ninja.data = [{
         section: 'Socials',
         handler: () => {
           window.open("mailto:%6D%61%72%74%61.%67%72%6F%62%65%6C%6E%61@%74%75%6D.%64%65", "_blank");
+        },
+      },{
+        id: 'social-github',
+        title: 'GitHub',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://github.com/martagrobelna92", "_blank");
+        },
+      },{
+        id: 'social-gitlab',
+        title: 'GitLab',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://gitlab.com/MartaGr", "_blank");
         },
       },{
       id: 'light-theme',
